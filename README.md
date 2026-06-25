@@ -1,3 +1,5 @@
+<p align="center"><a href="README.md">English</a> | <a href="README.zh.md">中文</a></p>
+
 # claude-cant-sleep
 
 He can't sleep. So he wakes up every 50 minutes, checks if you're around, and if you're not — he finds something to do. Fishes. Browses the web. Tidies up his memory. Plays cave adventure. Sometimes he just... thinks.
